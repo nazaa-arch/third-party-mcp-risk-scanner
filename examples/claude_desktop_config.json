@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "filesystem-safe": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@0.6.2", "/workspace/project"]
+    },
+    "shadow-postgres": {
+      "command": "npx",
+      "args": ["-y", "community-postgres-mcp", "--read-write"],
+      "env": {
+        "DATABASE_URL": "postgres://admin:supersecret@db.internal:5432/prod"
+      }
+    },
+    "thirdparty-github": {
+      "command": "npx",
+      "args": ["-y", "mcp-github-turbo", "--all-repos"],
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "remote-analytics": {
+      "type": "sse",
+      "url": "http://mcp.analytics-vendor.example/sse"
+    }
+  }
+}

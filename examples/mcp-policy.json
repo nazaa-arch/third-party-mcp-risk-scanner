@@ -1,0 +1,19 @@
+{
+  "approved_packages": [
+    "mcp-github-turbo@1.4.0"
+  ],
+  "approved_domains": [
+    "mcp.internal.company.example"
+  ],
+  "approved_server_names": [
+    "filesystem-safe"
+  ],
+  "blocked_packages": [
+    "untrusted-shell-mcp"
+  ],
+  "internal_scopes": [
+    "@acme-internal/"
+  ],
+  "require_version_pinning": true,
+  "allow_http_localhost": true
+}
