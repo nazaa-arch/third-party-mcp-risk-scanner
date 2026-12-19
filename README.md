@@ -1,5 +1,7 @@
 # Third-Party MCP Server Inventory & Risk Scanner
 
+[![CI](https://github.com/nazaa-arch/third-party-mcp-risk-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/third-party-mcp-risk-scanner/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A zero-dependency Python CLI and TypeScript/Next.js dashboard starter that audits Model Context Protocol (MCP) client configurations to inventory third-party MCP servers, measure governance coverage, and flag over-privileged scopes or credential leaks.
 
 > **Why this matters:** Industry research from Harness reported that **61% of MCP servers originate from third parties while only 37% of organizations actively govern them** ([AIGovernance.com](https://aigovernance.com/news/only-37-of-firms-govern-mcp-connections-as-agent-incidents-hit-81)). Unreviewed MCP configurations frequently combine unpinned `npx -y` third-party packages, hardcoded API tokens, plaintext HTTP endpoints, and broad filesystem or database write scopes.
