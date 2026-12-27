@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "third-party-mcp-risk-scanner"
-version = "0.1.0"
+version = "1.0.0"
 description = "CLI & TypeScript scanner auditing MCP client configs to inventory third-party servers and flag over-privileged scopes."
 readme = "README.md"
 license = { file = "LICENSE" }
